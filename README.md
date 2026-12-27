@@ -1,6 +1,8 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:161b22&height=180&section=header&text=Shrikant%20Wadikar&fontSize=44&fontColor=38bdf8&animation=fadeIn&fontAlignY=38&desc=Cloud%20%26%20DevOps%20Aspirant&descSize=18&descAlignY=62&descColor=94a3b8" alt="Shrikant Wadikar — Cloud & DevOps Aspirant" width="100%" />
+  <img src="./assets/banner.gif" alt="Shrikant Wadikar — Cloud & DevOps Aspirant" width="520" />
 </p>
+
+<h1 align="center">Shrikant Wadikar</h1>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
@@ -16,10 +18,6 @@
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <img src="https://img.shields.io/badge/OCI_Foundations-88%25-1E293B?style=for-the-badge&logo=oracle&logoColor=F80000" alt="OCI Foundations 88%" />
-</p>
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212750672-2f3f2b50-c84f-4ed8-a60a-849ae69ff9df.gif" alt="Developer Coding Workflow Animation" width="460" />
 </p>
 
 ---
@@ -106,14 +104,4 @@ I follow an **AWS-first, fundamentals-first** path across **Linux, AWS, Terrafor
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Beingwadikar&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=34d399&currStreakLabel=38bdf8" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Beingwadikar&theme=tokyo-night&bg_color=0d1117&color=94a3b8&line=38bdf8&point=34d399&area=true&hide_border=true" alt="Contribution Graph" />
-</p>
-
----
-
-<p align="center">
-  <sub>Strong fundamentals first. Build in public. Automate responsibly.</sub>
 </p>
