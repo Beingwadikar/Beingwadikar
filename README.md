@@ -1,5 +1,11 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Shrikant Wadikar — Cloud & DevOps Aspirant" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:161b22&height=180&section=header&text=Shrikant%20Wadikar&fontSize=44&fontColor=38bdf8&animation=fadeIn&fontAlignY=38&desc=Cloud%20%26%20DevOps%20Aspirant&descSize=18&descAlignY=62&descColor=94a3b8" alt="Shrikant Wadikar — Cloud & DevOps Aspirant" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=680&height=42&lines=AWS+%C2%B7+Terraform+%C2%B7+Docker+%C2%B7+Kubernetes+%C2%B7+CI%2FCD;Building+Real+Infrastructure+in+Public;OCI+Foundations+Certified+(88%25)" alt="Typing SVG" />
+  </a>
 </p>
 
 <p align="center">
@@ -9,10 +15,11 @@
   <a href="https://www.linkedin.com/in/shrikantwadikar/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:shrikant8485w@gmail.com">
-    <img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
-  </a>
   <img src="https://img.shields.io/badge/OCI_Foundations-88%25-1E293B?style=for-the-badge&logo=oracle&logoColor=F80000" alt="OCI Foundations 88%" />
+</p>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212750672-2f3f2b50-c84f-4ed8-a60a-849ae69ff9df.gif" alt="Developer Coding Workflow Animation" width="460" />
 </p>
 
 ---
@@ -76,7 +83,7 @@ I follow an **AWS-first, fundamentals-first** path across **Linux, AWS, Terrafor
       ✅ <b>OCI Foundations Associate</b> (<code>1Z0-1085-26</code>) — <b>88%</b><br />
       ✅ <b>OpenAI Academy</b> — AI Foundations<br />
       ✅ <b>OpenAI Academy</b> — Applied AI Foundations<br /><br />
-      <sub><i>AWS certifications intentionally omitted until earned.</i></sub>
+      <sub>AWS certifications intentionally omitted until earned.</sub>
     </td>
     <td width="50%" valign="top">
       <strong>Working Principles</strong><br /><br />
@@ -108,5 +115,5 @@ I follow an **AWS-first, fundamentals-first** path across **Linux, AWS, Terrafor
 ---
 
 <p align="center">
-  <sub><i>"Strong fundamentals first. Build in public. Automate responsibly."</i></sub>
+  <sub>Strong fundamentals first. Build in public. Automate responsibly.</sub>
 </p>
